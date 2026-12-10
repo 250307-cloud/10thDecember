@@ -11,7 +11,7 @@ int main()
     static int nums[30000];
     for (int i = 0; i < n; i++) {
         cin >> nums[i];
-    }
+    } 
 
     int k = removeDuplicates(nums, n);
     cout << k;
@@ -24,7 +24,7 @@ int main()
 
 int removeDuplicates(int nums[], int n)
 {
-    int* w = nullptr;
+    int* w = nums;
 
     for (int* r = nums; r < nums + n; r++) {
         if (r - nums < 2 || *r != *(w - 2)) {
